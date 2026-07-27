@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Face Mask Detection using CNN
 
 ## 📌 Project Overview
@@ -43,3 +44,6 @@ The CNN model successfully classifies images into:
 ## 👩‍💻 Author
 
 Pravalika Ravirala
+=======
+# Face-Mask-Detection
+>>>>>>> f0ce394fb5d1115ff4b0176269043b9d0f6acfb4
